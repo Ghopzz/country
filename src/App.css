@@ -1,0 +1,327 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  background:linear-gradient(
+    135deg,
+    #0f172a 0%,
+    #1e293b 50%,
+    #334155 100%
+  );
+  min-height:100vh;
+  color:#fff;
+}
+
+/* HEADER */
+
+.header{
+  position:sticky;
+  top:0;
+  z-index:1000;
+  background:rgba(15,23,42,0.95);
+  backdrop-filter:blur(10px);
+  padding:20px 60px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  border-bottom:1px solid rgba(255,255,255,.1);
+}
+
+.header h2{
+  font-size:34px;
+  font-weight:700;
+}
+
+.header nav{
+  display:flex;
+  gap:30px;
+}
+
+.header a{
+  color:white;
+  text-decoration:none;
+  font-size:18px;
+  transition:.3s;
+}
+
+.header a:hover{
+  color:#60a5fa;
+}
+
+/* HOME PAGE */
+
+.hero{
+  min-height:85vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding:20px;
+}
+
+.hero h1{
+  font-size:75px;
+  font-weight:800;
+  margin-bottom:20px;
+  background:linear-gradient(
+    90deg,
+    #60a5fa,
+    #38bdf8,
+    #22d3ee
+  );
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+
+.hero p{
+  font-size:24px;
+  color:#cbd5e1;
+  margin-bottom:40px;
+  max-width:700px;
+}
+
+.explore-btn{
+  background:linear-gradient(
+    135deg,
+    #2563eb,
+    #06b6d4
+  );
+  border:none;
+  color:white;
+  padding:18px 40px;
+  border-radius:15px;
+  font-size:18px;
+  font-weight:600;
+  cursor:pointer;
+  transition:.3s;
+  box-shadow:0 10px 30px rgba(37,99,235,.4);
+}
+
+.explore-btn:hover{
+  transform:translateY(-5px);
+  box-shadow:0 15px 35px rgba(37,99,235,.5);
+}
+
+/* CONTAINER */
+
+.container{
+  padding:40px 60px;
+}
+
+/* SEARCH */
+
+input,
+select{
+  width:100%;
+  padding:16px;
+  border:none;
+  outline:none;
+  border-radius:12px;
+  background:#1e293b;
+  color:white;
+  font-size:16px;
+  margin-bottom:20px;
+}
+
+input::placeholder{
+  color:#94a3b8;
+}
+
+/* COUNTRY GRID */
+
+.country-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+  gap:30px;
+  margin-top:30px;
+}
+
+/* CARD */
+
+.card{
+  background:rgba(255,255,255,.05);
+  backdrop-filter:blur(10px);
+  border:1px solid rgba(255,255,255,.1);
+  border-radius:20px;
+  overflow:hidden;
+  transition:.3s;
+}
+
+.card:hover{
+  transform:translateY(-100px);
+  box-shadow:0 15px 30px rgba(0,0,0,.3);
+}
+
+.card img{
+  width:100%;
+  height:220px;
+  object-fit:cover;
+}
+
+.card h3{
+  padding:15px;
+  font-size:24px;
+  color:white;
+}
+
+.card p{
+  padding:0 15px 12px;
+  color:#cbd5e1;
+}
+
+.card a{
+  text-decoration:none;
+}
+
+.card .explore-btn{
+  margin:15px;
+  display:inline-block;
+}
+
+/* DETAILS PAGE */
+
+.details{
+  max-width:1000px;
+  margin:40px auto;
+  background:rgba(255,255,255,.05);
+  backdrop-filter:blur(15px);
+  border-radius:20px;
+  padding:40px;
+  border:1px solid rgba(255,255,255,.1);
+}
+
+.details img{
+  width:100%;
+  max-width:500px;
+  display:block;
+  margin:0 auto 30px;
+  border-radius:15px;
+}
+
+.details h1{
+  text-align:center;
+  margin-bottom:25px;
+  font-size:48px;
+}
+
+.details p{
+  font-size:20px;
+  margin:15px 0;
+  color:#e2e8f0;
+}
+
+/* BACK BUTTON */
+
+.back-btn{
+  background:#2563eb;
+  color:white;
+  border:none;
+  padding:12px 25px;
+  border-radius:10px;
+  cursor:pointer;
+  margin-bottom:25px;
+  font-size:16px;
+}
+
+.back-btn:hover{
+  background:#1d4ed8;
+}
+
+/* MAP BUTTON */
+
+.map-btn{
+  display:inline-block;
+  margin-top:20px;
+  padding:12px 25px;
+  background:#16a34a;
+  color:white;
+  text-decoration:none;
+  border-radius:10px;
+}
+
+.map-btn:hover{
+  background:#15803d;
+}
+
+/* ABOUT */
+
+.about{
+  max-width:900px;
+  margin:50px auto;
+  padding:40px;
+  background:rgba(255,255,255,.05);
+  backdrop-filter:blur(15px);
+  border-radius:20px;
+}
+
+.about h1{
+  margin-bottom:20px;
+}
+
+.about p{
+  font-size:18px;
+  line-height:1.8;
+  color:#cbd5e1;
+}
+
+/* FOOTER */
+
+.footer{
+  background:#020617;
+  text-align:center;
+  padding:25px;
+  margin-top:50px;
+  color:#94a3b8;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+  .header{
+    flex-direction:column;
+    gap:15px;
+    padding:20px;
+  }
+
+  .hero h1{
+    font-size:45px;
+  }
+
+  .hero p{
+    font-size:18px;
+  }
+
+  .container{
+    padding:20px;
+  }
+
+  .details{
+    margin:20px;
+    padding:20px;
+  }
+}
+.footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: #ffffff;
+  color: rgb(0, 0, 0);
+  text-align: center;
+  padding: 15px 0;
+  font-size: 14px;
+  z-index: 1000;
+}
+.home {
+  min-height: 100vh;
+  background: url("https://wallpaperaccess.com/full/1197586.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
